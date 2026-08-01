@@ -1,0 +1,45 @@
+# --- Secrets / credentials ---
+*.env
+.env.*
+*.pem
+*.key
+*.crt
+*_rsa
+*_rsa.pub
+id_rsa*
+secrets.*
+credentials.*
+config.local.*
+
+# --- Captured / large data (never commit real traffic captures) ---
+*.pcap
+*.pcapng
+*.log
+!evidence/**/*.log.md
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# --- Virtual environments / dependency clutter ---
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+node_modules/
+
+# --- Editor / OS junk ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- VM / lab artifacts ---
+*.vmdk
+*.ova
+*.ovf
+*.iso
+
+# --- Local overrides ---
+*.local
